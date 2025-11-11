@@ -1,0 +1,123 @@
+h1{
+  color: #1e3a8a;
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0f4c75, #3282b8, #bbe1fa);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+input{
+  padding: 10px 15px;
+  margin: 15px 0 25px;
+  width: 100px;
+  border: 2px solid #133f8b;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.catalogo {
+  background: white;
+  width: 100%;
+  max-width: 1000px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+
+.table{
+  margin: auto;
+  background-color: white;
+  border-collapse: collapse;
+  width: 50%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.table th {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 10px;
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.table tr:hover {
+  background-color: #e0f2fe;
+  transition: 0.3s;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.edit{
+  background-color: #1e3a8a;
+  border: none;
+  color: white;
+}
+
+.edit:hover {
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  transform: scale(1.05);
+}
+
+.delete{
+    background-color: crimson;
+    border: none;
+    color: white;
+}
+
+.delete:hover {
+  background: linear-gradient(135deg, #ef4444, #f87171);
+  transform: scale(1.05);
+}
+
+.add{
+    background-color: rgb(24, 167, 24);
+    font-size: 15px;
+    border: none;
+    color: white;
+    width: 180px;
+    padding: 10px 15px;
+    margin: 15px 0 25px;
+    border-radius: 6px;
+}
+
+.add:hover {
+  background: linear-gradient(135deg, #08530e, #2eb334);
+  transform: scale(1.05);
+}
+
+.filter{
+  padding: 10px 15px;
+  margin: 15px 0 25px;
+  width: 280px;
+  border: 2px solid #133f8b;
+  border-radius: 6px;
+  outline: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+
+
+

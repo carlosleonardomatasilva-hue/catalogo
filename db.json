@@ -1,0 +1,132 @@
+{
+  "autos": [
+    {
+      "id": "2",
+      "marca": "Honda",
+      "modelo": "Civic",
+      "anio": 2021,
+      "precio": 310000,
+      "color": "Azul"
+    },
+    {
+      "id": "3",
+      "marca": "Nissan",
+      "modelo": "Sentra",
+      "anio": 2023,
+      "precio": 345000,
+      "color": "Blanco"
+    },
+    {
+      "id": "4",
+      "marca": "Mazda",
+      "modelo": "3",
+      "anio": 2020,
+      "precio": 295000,
+      "color": "Gris"
+    },
+    {
+      "id": "5",
+      "marca": "Chevrolet",
+      "modelo": "Onix",
+      "anio": 2024,
+      "precio": 265000,
+      "color": "Negro"
+    },
+    {
+      "id": "6",
+      "marca": "Volkswagen",
+      "modelo": "Jetta",
+      "anio": 2022,
+      "precio": 330000,
+      "color": "Blanco"
+    },
+    {
+      "id": "7",
+      "marca": "Kia",
+      "modelo": "Rio",
+      "anio": 2023,
+      "precio": 280000,
+      "color": "Plata"
+    },
+    {
+      "id": "8",
+      "marca": "Hyundai",
+      "modelo": "Elantra",
+      "anio": 2021,
+      "precio": 290000,
+      "color": "Gris"
+    },
+    {
+      "id": "9",
+      "marca": "Ford",
+      "modelo": "Focus",
+      "anio": 2020,
+      "precio": 275000,
+      "color": "Azul"
+    },
+    {
+      "id": "10",
+      "marca": "BMW",
+      "modelo": "Serie 3",
+      "anio": 2023,
+      "precio": 820000,
+      "color": "Negro"
+    },
+    {
+      "id": "11",
+      "marca": "Audi",
+      "modelo": "A3",
+      "anio": 2022,
+      "precio": 850000,
+      "color": "Blanco"
+    },
+    {
+      "id": "12",
+      "marca": "Mercedes-Benz",
+      "modelo": "Clase C",
+      "anio": 2023,
+      "precio": 920000,
+      "color": "Gris oscuro"
+    },
+    {
+      "id": "13",
+      "marca": "Tesla",
+      "modelo": "Model 3",
+      "anio": 2024,
+      "precio": 990000,
+      "color": "Rojo"
+    },
+    {
+      "id": "14",
+      "marca": "Subaru",
+      "modelo": "Impreza",
+      "anio": 2021,
+      "precio": 375000,
+      "color": "Azul"
+    },
+    {
+      "id": "15",
+      "marca": "Peugeot",
+      "modelo": "208",
+      "anio": 2020,
+      "precio": 315000,
+      "color": "Blanco"
+    },
+    {
+      "id": "16",
+      "marca": "Renault",
+      "modelo": "Kwid",
+      "anio": 2022,
+      "precio": 250000,
+      "color": "Naranja"
+    },
+    {
+      "id": "17",
+      "marca": "Suzuki",
+      "modelo": "Swift",
+      "anio": 2025,
+      "precio": 290000,
+      "color": "Rojo"
+    }
+  ]
+}
